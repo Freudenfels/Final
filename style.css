@@ -277,6 +277,8 @@ h3 {
   letter-spacing: -.03em;
   color: var(--clr-text);
   margin-bottom: 24px;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 .hero-text {
@@ -832,9 +834,17 @@ h3 {
     padding-bottom: 60px;
     text-align: center;
   }
-  .hero-content { order: 1; }
+  .hero-content {
+    order: 1;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero-eyebrow { text-align: center; }
+  .hero h1      { text-align: center; width: 100%; }
   .hero-visual  { order: 2; }
-  .hero-text    { margin-inline: auto; }
+  .hero-text    { margin-inline: auto; text-align: center; }
   .hero-actions { justify-content: center; }
   .hero-card-grid { max-width: 100%; margin-inline: auto; }
 
@@ -905,7 +915,7 @@ h3 {
 }
 
 @media (max-width: 480px) {
-  .hero h1 { font-size: 2.4rem; }
+  .hero h1 { font-size: 1.9rem; }
   .hero-card-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
   .hero-card { padding: 20px 14px; }
   .contact-form-wrap { padding: 28px 20px; }
