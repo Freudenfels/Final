@@ -190,14 +190,18 @@ h3 {
 }
 
 .logo {
-  font-size: 1.5rem;
-  font-weight: 800;
-  letter-spacing: -.03em;
+  display: inline-flex;
+  align-items: center;
 }
-.logo-sb   { color: var(--clr-primary); }
-.logo-pack { color: var(--clr-text); }
-.logo-light .logo-sb   { color: #60a5fa; }
-.logo-light .logo-pack { color: #fff; }
+.logo-img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+.logo-img-footer {
+  height: 44px;
+  filter: brightness(0) invert(1);
+}
 
 .nav-links {
   display: flex;
