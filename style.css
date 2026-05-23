@@ -197,6 +197,7 @@ h3 {
   height: 40px;
   width: auto;
   display: block;
+  max-width: 160px;
 }
 .logo-img-footer {
   height: 44px;
@@ -869,6 +870,8 @@ h3 {
 
 @media (max-width: 768px) {
   :root { --section-py: 64px; }
+
+  .logo-img { height: 28px; }
 
   .nav-links {
     position: fixed;
